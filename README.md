@@ -24,4 +24,4 @@ The Energy Grids Team (2026). Easing power grid congestion. [online] Google Deep
 
 ## License
 
-MIT, see the LICENSE file.
+MIT, see the [LICENSE](https://github.com/polarvapourer/Grid-Switcher#).
