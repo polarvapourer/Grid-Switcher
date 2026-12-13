@@ -3,6 +3,7 @@
 # @Version: 1.0.0
 
 # Run this file to see the results for the toy grid.
+import sys
 from grid import LINES, POWER
 from search import score, try_everything, one_at_a_time
 
@@ -25,3 +26,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # A double-clicked .exe closes its window at once, so wait for the reader.
+    if getattr(sys, "frozen", False):
+        input("Press Enter to close.")
