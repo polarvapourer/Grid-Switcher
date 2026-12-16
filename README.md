@@ -18,7 +18,7 @@ Needs Python 3 and no extra packages.
 Inspired by Google DeepMind's December 2026 work on grid congestion.
 This project is independent of it.
 
-## Refrences
+## References
 
 The Energy Grids Team (2026). Easing power grid congestion. [online] Google DeepMind. Available at: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 
